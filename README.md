@@ -1,8 +1,36 @@
+<div align="center">
+
+<img src="docs/logo.png" width="110" alt="DoIT logo" />
+
 # DoIT · 个人任务管理 App
 
 一个 vibe coding 出来的个人任务管理应用：React + TypeScript + Capacitor 打包成安卓 APK，数据存云端，换设备登录同一邮箱自动同步。内置一个 LLM 周小结助手「小Do」，会根据你的完成记录写一段鼓励式复盘。
 
 > 这个项目从需求、设计、编码到打包发布，全程由人与 AI Agent 对话协作完成（vibe coding）。仓库保留完整源码，供学习与二次开发。
+
+**[📦 下载安卓 APK（v2.4）](https://github.com/Nereusli/DoIT--APP/releases/download/v2.4/DoIT-v2.4.apk)** · **[🌐 网页版直接用](https://my-tasks-05994.app.workbuddy.host/?sharecode=ZGDDKBAY7S)** · **[📄 全部版本](https://github.com/Nereusli/DoIT--APP/releases)**
+
+</div>
+
+---
+
+## 截图预览
+
+| 今日待办 | 周计划 | 月计划 | 快捷创建 |
+|---|---|---|---|
+| ![今日待办](docs/screenshots/today.jpg) | ![周计划](docs/screenshots/plan-week.jpg) | ![月计划](docs/screenshots/plan-month.jpg) | ![快捷创建](docs/screenshots/fab-menu.jpg) |
+
+| 长期打卡 | 随手记 | 完成历史 | 小Do 周小结 |
+|---|---|---|---|
+| ![长期打卡](docs/screenshots/habits.jpg) | ![随手记](docs/screenshots/notes.jpg) | ![完成历史](docs/screenshots/history.jpg) | ![小Do周小结](docs/screenshots/xiaodo-summary.jpg) |
+
+---
+
+## 下载与使用
+
+- **安卓 App**：直接下载 [Release 里的 APK](https://github.com/Nereusli/DoIT--APP/releases/download/v2.4/DoIT-v2.4.apk) 安装（Android 8+）。APK 的 WebView 加载线上网页，所以后续功能更新无需重装、打开即最新版
+- **网页版**：手机 / 电脑浏览器直接访问 [在线地址](https://my-tasks-05994.app.workbuddy.host/?sharecode=ZGDDKBAY7S)，和 App 同一套账号与数据
+- **账号**：任一入口用邮箱验证码注册登录，多设备登录同一邮箱自动同步
 
 ---
 
@@ -134,7 +162,7 @@ keyPassword=你的密码
 
 ## 隐私与数据
 
-- 账户与数据存在你自己的云服务实例里，本项目仓库**不含任何真实账号、密钥或分享码**
+- 数据存在作者自己的云服务实例里；仓库源码**不含任何真实账号或密钥**（配置已抽成环境变量），README 中的演示地址仅供体验
 - 头像裁剪压缩到 128px 后存云端；随手记、任务文本均按账号隔离
 - 「小Do」周小结会把完成记录标题发给云端大模型做总结，如介意可在 `src/lib/agent.ts` 里改成本地总结模式
 
