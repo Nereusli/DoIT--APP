@@ -1,0 +1,37 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.tsbuildinfo
+vite.config.ts.timestamp-*.mjs
+
+# 环境变量（含你的云服务凭据，千万别提交）
+.env
+.env.local
+.env.*.local
+
+# 本地配置
+android/local.properties
+
+# Android 签名密钥（千万别提交）
+*.keystore
+*.jks
+android/keystore.properties
+keystore.properties
+
+# Android 构建产物
+android/build/
+android/.gradle/
+android/app/build/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+android/capacitor-cordova-android-plugins/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+*.iml
+*.log
